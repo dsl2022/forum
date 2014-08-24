@@ -1,2 +1,4 @@
 _site/
 /.project
+config.bat
+node_modules
